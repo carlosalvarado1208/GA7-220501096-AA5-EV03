@@ -1,0 +1,15 @@
+[
+  { "_id": 1, "nombre": "Julio", "apellidos": "Vargas", "cedula": "24148520", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 2, "nombre": "Dayanna", "apellidos": "Arévalo", "cedula": "74189433", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 3, "nombre": "Emilio", "apellidos": "Torres", "cedula": "1000000", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 4, "nombre": "Julio", "apellidos": "Torres", "cedula": "1000000", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 5, "nombre": "Julio", "apellidos": "Torres", "cedula": "1000000", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 6, "nombre": "Emilio", "apellidos": "Torres", "cedula": "1000000", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 7, "nombre": "Emilio", "apellidos": "Vargas", "cedula": "74189433", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 8, "nombre": "Emilio", "apellidos": "Vargas", "cedula": "74189433", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 9, "nombre": "Emilio", "apellidos": "Vargas", "cedula": "74189433", "fk_OPERADOR_ADMINISTRADOR": 2 },
+  { "_id": 10, "nombre": "Maria", "apellidos": "Rojas", "cedula": "555556", "fk_OPERADOR_ADMINISTRADOR": 2 },
+  { "_id": 11, "nombre": "Maria", "apellidos": "Rojas", "cedula": "555556", "fk_OPERADOR_ADMINISTRADOR": 2 },
+  { "_id": 12, "nombre": "Brayan", "apellidos": "Alvarado", "cedula": "123456789", "fk_OPERADOR_ADMINISTRADOR": 1 },
+  { "_id": 13, "nombre": "Brayan", "apellidos": "Alvarado", "cedula": "1234567890", "fk_OPERADOR_ADMINISTRADOR": 1 }
+]
